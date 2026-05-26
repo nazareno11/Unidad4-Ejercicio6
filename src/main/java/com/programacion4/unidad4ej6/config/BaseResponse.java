@@ -5,6 +5,8 @@ import java.time.ZoneOffset;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 
+import com.programacion4.unidad4ej6.feature.insumo.dtos.response.InsumoResponseDTO;
+
 import lombok.Builder;
 import lombok.Getter;
 
@@ -29,5 +31,10 @@ public class BaseResponse<T> {
         return DateTimeFormatter.ISO_INSTANT
                 .withZone(ZoneOffset.UTC)
                 .format(Instant.now());
+    }
+
+    public static BaseResponse<InsumoResponseDTO> created(InsumoResponseDTO responseDTO) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'created'");
     }
 }
